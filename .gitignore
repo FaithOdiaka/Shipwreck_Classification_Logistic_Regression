@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# Environments
+.env
+venv/
+env/
+
+# Editor files (e.g., VS Code)
+.vscode/
+
+# MacOS files
+.DS_Store
+
+# Pytest cache
+.pytest_cache/
